@@ -973,5 +973,29 @@
     "stress_avg": 45,
     "hrv_ms": 37,
     "hrv_status": "BALANCED"
+  },
+  {
+    "d": "2026-11-28",
+    "steps": 12590,
+    "sleep_hours": 8.27,
+    "sleep_score": 68,
+    "resting_hr": 62.0,
+    "body_battery_high": 39,
+    "body_battery_low": 5,
+    "stress_avg": 37,
+    "hrv_ms": 38,
+    "hrv_status": "BALANCED"
+  },
+  {
+    "d": "2026-11-29",
+    "steps": 6421,
+    "sleep_hours": 8.5,
+    "sleep_score": 73,
+    "resting_hr": 66.0,
+    "body_battery_high": 48,
+    "body_battery_low": 5,
+    "stress_avg": 31,
+    "hrv_ms": 34,
+    "hrv_status": "BALANCED"
   }
 ]
