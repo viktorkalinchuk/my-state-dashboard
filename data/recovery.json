@@ -997,5 +997,17 @@
     "stress_avg": 31,
     "hrv_ms": 34,
     "hrv_status": "BALANCED"
+  },
+  {
+    "d": "2026-11-30",
+    "steps": 7705,
+    "sleep_hours": 7.37,
+    "sleep_score": 86,
+    "resting_hr": 59.0,
+    "body_battery_high": 84,
+    "body_battery_low": 19,
+    "stress_avg": 27,
+    "hrv_ms": 48,
+    "hrv_status": "BALANCED"
   }
 ]
