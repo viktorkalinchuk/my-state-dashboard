@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-04T05:50:34Z",
-    "last_processed_date": "2026-12-03",
+    "updated_at": "2026-12-05T14:09:04Z",
+    "last_processed_date": "2026-12-04",
     "garmin_account_start": "2025-03-25",
     "surgery_date": "2026-05-14",
     "bench_gap": {
@@ -737,8 +737,8 @@
     },
     {
       "month": "2026-12",
-      "sum": 23528,
-      "count": 3
+      "sum": 32661,
+      "count": 4
     }
   ],
   "sleep_monthly": [
@@ -849,8 +849,8 @@
     },
     {
       "month": "2026-12",
-      "sum": 21.684,
-      "count": 3
+      "sum": 28.951,
+      "count": 4
     }
   ],
   "training_monthly": [
