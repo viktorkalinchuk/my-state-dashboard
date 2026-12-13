@@ -1141,5 +1141,17 @@
     "stress_avg": 42,
     "hrv_ms": 42,
     "hrv_status": "UNBALANCED"
+  },
+  {
+    "d": "2026-12-12",
+    "steps": 11722,
+    "sleep_hours": 7.37,
+    "sleep_score": 75,
+    "resting_hr": 65.0,
+    "body_battery_high": 39,
+    "body_battery_low": 5,
+    "stress_avg": 38,
+    "hrv_ms": 34,
+    "hrv_status": "LOW"
   }
 ]
