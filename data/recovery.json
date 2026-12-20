@@ -1153,5 +1153,89 @@
     "stress_avg": 38,
     "hrv_ms": 34,
     "hrv_status": "LOW"
+  },
+  {
+    "d": "2026-12-13",
+    "steps": 5447,
+    "sleep_hours": 8.8,
+    "sleep_score": 79,
+    "resting_hr": 61.0,
+    "body_battery_high": 70,
+    "body_battery_low": 5,
+    "stress_avg": 34,
+    "hrv_ms": 42,
+    "hrv_status": "UNBALANCED"
+  },
+  {
+    "d": "2026-12-14",
+    "steps": 5499,
+    "sleep_hours": 7.07,
+    "sleep_score": 78,
+    "resting_hr": 63.0,
+    "body_battery_high": 62,
+    "body_battery_low": 11,
+    "stress_avg": 35,
+    "hrv_ms": 41,
+    "hrv_status": "UNBALANCED"
+  },
+  {
+    "d": "2026-12-15",
+    "steps": 3911,
+    "sleep_hours": 8.02,
+    "sleep_score": 74,
+    "resting_hr": 62.0,
+    "body_battery_high": 53,
+    "body_battery_low": 5,
+    "stress_avg": 44,
+    "hrv_ms": 36,
+    "hrv_status": "UNBALANCED"
+  },
+  {
+    "d": "2026-12-16",
+    "steps": 3032,
+    "sleep_hours": 8.63,
+    "sleep_score": 70,
+    "resting_hr": 66.0,
+    "body_battery_high": 36,
+    "body_battery_low": 5,
+    "stress_avg": 41,
+    "hrv_ms": 30,
+    "hrv_status": "LOW"
+  },
+  {
+    "d": "2026-12-17",
+    "steps": 4627,
+    "sleep_hours": 9.37,
+    "sleep_score": 82,
+    "resting_hr": 62.0,
+    "body_battery_high": 55,
+    "body_battery_low": 5,
+    "stress_avg": 37,
+    "hrv_ms": 35,
+    "hrv_status": "LOW"
+  },
+  {
+    "d": "2026-12-18",
+    "steps": 5007,
+    "sleep_hours": 7.82,
+    "sleep_score": 63,
+    "resting_hr": 63.0,
+    "body_battery_high": 47,
+    "body_battery_low": 11,
+    "stress_avg": 37,
+    "hrv_ms": 33,
+    "hrv_status": "LOW"
+  },
+  {
+    "d": "2026-12-19",
+    "steps": 10067,
+    "sleep_hours": 8.23,
+    "sleep_score": 83,
+    "resting_hr": 63.0,
+    "body_battery_high": 61,
+    "body_battery_low": 8,
+    "stress_avg": 38,
+    "hrv_ms": 38,
+    "hrv_status": "LOW"
   }
 ]
