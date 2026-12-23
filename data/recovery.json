@@ -1261,5 +1261,17 @@
     "stress_avg": 36,
     "hrv_ms": 35,
     "hrv_status": "LOW"
+  },
+  {
+    "d": "2026-12-22",
+    "steps": 6101,
+    "sleep_hours": 7.55,
+    "sleep_score": 75,
+    "resting_hr": 62.0,
+    "body_battery_high": 60,
+    "body_battery_low": 5,
+    "stress_avg": 48,
+    "hrv_ms": 38,
+    "hrv_status": "LOW"
   }
 ]
